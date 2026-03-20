@@ -1,6 +1,7 @@
 package com.example.coursestesttask
 
 import android.os.Bundle
+import android.view.View
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.navigation.fragment.NavHostFragment
@@ -17,5 +18,18 @@ class RootActivity : AppCompatActivity() {
 
         val navHostFragment = supportFragmentManager.findFragmentById(R.id.container_view) as NavHostFragment
         val navController = navHostFragment.navController
+        
+        navController.addOnDestinationChangedListener { _, destination, _ ->
+            when(destination.id) {
+                R.id.loginFragment -> {
+                    binding.bottomNavigationView.visibility = View.GONE
+                    binding.guideLine.visibility = View.GONE
+                }
+                else -> {
+                    binding.bottomNavigationView.visibility = View.VISIBLE
+                    binding.guideLine.visibility = View.VISIBLE
+                }
+            }
+        }
     }
 }
