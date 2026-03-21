@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#151515"
-    tools:context=".LoginFragment">
+    tools:context=".login.LoginFragment">
 
     <TextView
         android:id="@+id/enterText"
@@ -43,6 +43,7 @@
         android:background="@drawable/bg_input"
         android:hint="example@gmail.com"
         android:paddingLeft="16dp"
+        android:textColor="#f2f2f3"
         android:textColorHint="#f2f2f3"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -70,6 +71,7 @@
         android:background="@drawable/bg_input"
         android:hint="Введите пароль"
         android:paddingHorizontal="16dp"
+        android:textColor="#f2f2f3"
         android:textColorHint="#f2f2f3"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -81,7 +83,7 @@
         android:layout_height="48dp"
         android:layout_marginHorizontal="16dp"
         android:layout_marginTop="24dp"
-        android:backgroundTint="#12b956"
+        android:backgroundTint="@color/button_enter_selector"
         android:text="Вход"
         android:textColor="#f2f2f3"
         app:cornerRadius="32dp"
