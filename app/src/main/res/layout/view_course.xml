@@ -11,7 +11,6 @@
         android:layout_width="0dp"
         android:layout_height="114dp"
         android:background="@drawable/course_view_bg"
-        android:clipChildren="true"
         android:clipToOutline="true"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -22,9 +21,55 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:scaleType="centerCrop"
-            android:src="@drawable/cover" />
+            android:src="@drawable/img_cover" />
 
     </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/rateShape"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/transparent_shape_2"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="@id/image"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="6dp"
+            android:src="@drawable/ic_rate_star" />
+
+        <TextView
+            android:id="@+id/rate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="6dp"
+            android:textColor="#f2f2f3"
+            android:textSize="12sp"
+            tools:text="4.9" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/transparent_shape_2"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="6dp"
+        android:textColor="#f2f2f3"
+        app:layout_constraintBottom_toBottomOf="@id/rateShape"
+        app:layout_constraintStart_toEndOf="@id/rateShape"
+        app:layout_constraintTop_toTopOf="@id/rateShape"
+        tools:text="22 Мая 2024" />
+
 
     <ImageView
         android:id="@+id/favoriteButton"
