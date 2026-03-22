@@ -11,6 +11,8 @@
         android:layout_width="0dp"
         android:layout_height="114dp"
         android:background="@drawable/course_view_bg"
+        android:clipChildren="true"
+        android:clipToOutline="true"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
@@ -19,7 +21,6 @@
             android:id="@+id/imageSrc"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="@drawable/course_view_bg"
             android:scaleType="centerCrop"
             android:src="@drawable/cover" />
 
