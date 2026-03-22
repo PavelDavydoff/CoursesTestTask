@@ -8,6 +8,7 @@ import android.view.ViewGroup
 import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.lifecycleScope
+import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.coursestesttask.databinding.FragmentHomeBinding
 import kotlinx.coroutines.launch
 import org.koin.androidx.viewmodel.ext.android.viewModel
@@ -17,6 +18,8 @@ class HomeFragment : Fragment() {
     private val binding get() = _binding!!
 
     private val viewModel: HomeViewModel by viewModel()
+
+    private lateinit var coursesAdapter: CoursesAdapter
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -30,20 +33,32 @@ class HomeFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        setupRecyclerView()
         observeState()
+    }
+
+    private fun setupRecyclerView() {
+        coursesAdapter = CoursesAdapter()
+        with(binding) {
+            recyclerView.adapter = coursesAdapter
+            recyclerView.layoutManager =
+                LinearLayoutManager(context, LinearLayoutManager.VERTICAL, false)
+        }
     }
 
     private fun observeState() {
         lifecycleScope.launch {
             viewModel.state.collect { uiState ->
 
-                // показать ошибки
                 uiState.error?.let {
                     Toast.makeText(requireContext(), it, Toast.LENGTH_SHORT).show()
                 }
 
-                // обновляем RecyclerView
-               Log.d("Список курсов", uiState.courses.toString())
+                coursesAdapter.courses.clear()
+                coursesAdapter.courses.addAll(uiState.courses)
+                coursesAdapter.notifyDataSetChanged()
+
+                Log.d("Список курсов", uiState.courses.toString())
             }
         }
     }
