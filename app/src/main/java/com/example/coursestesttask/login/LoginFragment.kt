@@ -8,6 +8,8 @@ import android.view.ViewGroup
 import androidx.core.net.toUri
 import androidx.core.widget.doOnTextChanged
 import androidx.fragment.app.Fragment
+import androidx.navigation.fragment.findNavController
+import com.example.coursestesttask.R
 import com.example.coursestesttask.databinding.FragmentLoginBinding
 import org.koin.androidx.viewmodel.ext.android.viewModel
 
@@ -55,6 +57,10 @@ class LoginFragment : Fragment() {
 
         okButton.setOnClickListener {
             openUrl("https://ok.ru/")
+        }
+
+        enterButton.setOnClickListener {
+            findNavController().navigate(R.id.homeFragment)
         }
     }
 
