@@ -96,7 +96,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:text="Нету аккаунта?"
+        android:text="Нет аккаунта?"
         android:textAlignment="textEnd"
         android:textColor="#f2f2f3"
         android:textSize="12sp"

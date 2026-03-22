@@ -36,22 +36,10 @@
         android:background="#24252a"
         app:itemIconTint="@drawable/menu_colors_selector"
         app:itemTextColor="@drawable/menu_colors_selector"
-        app:layout_constraintBottom_toTopOf="@id/gestureBar"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:menu="@menu/bottom_navigation_menu" />
-
-    <ImageView
-        android:id="@+id/gestureBar"
-        android:layout_width="0dp"
-        android:layout_height="24dp"
-        android:layout_marginBottom="12dp"
-        android:background="#24252a"
-        android:scaleType="center"
-        android:src="@drawable/ic_handle"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
