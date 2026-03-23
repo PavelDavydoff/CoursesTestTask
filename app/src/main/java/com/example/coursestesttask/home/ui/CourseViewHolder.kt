@@ -23,7 +23,7 @@ class CourseViewHolder(
         description.text = model.description
         price.text = model.price
         rate.text = model.rate.toString()
-        date.text = model.startDate
+        date.text = model.publishDate
 
         favorite.setImageResource(
             if (model.isFavorite) R.drawable.ic_favorite_2_selected

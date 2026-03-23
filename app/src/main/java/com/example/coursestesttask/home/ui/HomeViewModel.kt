@@ -8,9 +8,6 @@ import com.example.coursestesttask.home.domain.GetCoursesUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.catch
-import kotlinx.coroutines.flow.map
-import kotlinx.coroutines.flow.toSet
 import kotlinx.coroutines.launch
 
 class HomeViewModel(
@@ -32,12 +29,13 @@ class HomeViewModel(
 
                 val courses = getCoursesUseCase()
 
-                checkFavorites(courses)
-
                 _state.value = _state.value.copy(
                     isLoading = false,
                     courses = courses
                 )
+
+                checkFavorites()
+
             } catch (e: Exception) {
                 _state.value = _state.value.copy(
                     isLoading = false,
@@ -47,13 +45,13 @@ class HomeViewModel(
         }
     }
 
-    private fun checkFavorites(courses: List<Course>) {
+    private fun checkFavorites() {
         viewModelScope.launch {
             favoriteUseCase.getFavorites().collect { favoriteCourses ->
 
                 val favoriteIds = favoriteCourses.map { it.id }.toSet()
 
-                val updatedCourses = courses.map { course ->
+                val updatedCourses = _state.value.courses.map { course ->
                     course.copy(isFavorite = course.id in favoriteIds)
                 }
 
@@ -81,5 +79,11 @@ class HomeViewModel(
 
             _state.value = _state.value.copy(courses = updatedList)
         }
+    }
+
+    fun sortByDate() {
+        val sorted = _state.value.courses.sortedByDescending { it.publishDate }
+
+        _state.value = _state.value.copy(courses = sorted)
     }
 }

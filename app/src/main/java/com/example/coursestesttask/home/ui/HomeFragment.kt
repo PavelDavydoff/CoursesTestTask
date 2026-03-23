@@ -35,6 +35,10 @@ class HomeFragment : Fragment() {
 
         setupRecyclerView()
         observeState()
+
+        binding.sortButton.setOnClickListener {
+            viewModel.sortByDate()
+        }
     }
 
     private fun setupRecyclerView() {
