@@ -56,6 +56,9 @@ class HomeFragment : Fragment() {
         lifecycleScope.launch {
             viewModel.state.collect { uiState ->
 
+                binding.progressBar.visibility =
+                    if (uiState.isLoading) View.VISIBLE else View.GONE
+
                 uiState.error?.let {
                     Toast.makeText(requireContext(), it, Toast.LENGTH_SHORT).show()
                 }

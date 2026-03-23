@@ -56,7 +56,6 @@ class HomeViewModel(
                 }
 
                 _state.value = _state.value.copy(
-                    isLoading = false,
                     courses = updatedCourses
                 )
             }

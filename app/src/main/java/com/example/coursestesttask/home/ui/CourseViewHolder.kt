@@ -5,6 +5,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.example.coursestesttask.R
+import com.example.coursestesttask.home.DateFormatter
 import com.example.coursestesttask.home.domain.Course
 
 class CourseViewHolder(
@@ -21,9 +22,9 @@ class CourseViewHolder(
     fun bind(model: Course) {
         title.text = model.title
         description.text = model.description
-        price.text = model.price
+        price.text = "${model.price} ₽"
         rate.text = model.rate.toString()
-        date.text = model.publishDate
+        date.text = DateFormatter.format(model.publishDate)
 
         favorite.setImageResource(
             if (model.isFavorite) R.drawable.ic_favorite_2_selected
