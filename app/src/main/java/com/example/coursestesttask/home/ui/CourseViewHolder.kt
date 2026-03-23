@@ -7,7 +7,10 @@ import androidx.recyclerview.widget.RecyclerView
 import com.example.coursestesttask.R
 import com.example.coursestesttask.home.domain.Course
 
-class CourseViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
+class CourseViewHolder(
+    itemView: View,
+    private val onFavoriteClick: (Course) -> Unit
+) : RecyclerView.ViewHolder(itemView) {
     private val title = itemView.findViewById<TextView>(R.id.title)
     private val description = itemView.findViewById<TextView>(R.id.description)
     private val price = itemView.findViewById<TextView>(R.id.price)
@@ -22,5 +25,13 @@ class CourseViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         rate.text = model.rate.toString()
         date.text = model.startDate
 
+        favorite.setImageResource(
+            if (model.isFavorite) R.drawable.ic_favorite_2_selected
+            else R.drawable.ic_favorite_2
+        )
+
+        favorite.setOnClickListener {
+            onFavoriteClick(model)
+        }
     }
 }

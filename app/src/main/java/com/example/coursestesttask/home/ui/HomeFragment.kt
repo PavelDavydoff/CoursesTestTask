@@ -38,7 +38,9 @@ class HomeFragment : Fragment() {
     }
 
     private fun setupRecyclerView() {
-        coursesAdapter = CoursesAdapter()
+        coursesAdapter = CoursesAdapter { course ->
+            viewModel.onFavoriteClick(course)
+        }
         with(binding) {
             recyclerView.adapter = coursesAdapter
             recyclerView.layoutManager =
