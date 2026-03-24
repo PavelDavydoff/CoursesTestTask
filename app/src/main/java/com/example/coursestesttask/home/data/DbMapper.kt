@@ -26,7 +26,7 @@ object DbMapper {
             price = course.price,
             rate = course.rate,
             startDate = course.startDate,
-            isFavorite = course.isFavorite,
+            isFavorite = true,
             publishDate = course.publishDate
         )
     }

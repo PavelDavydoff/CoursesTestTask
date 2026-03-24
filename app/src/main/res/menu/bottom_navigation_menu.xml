@@ -5,11 +5,11 @@
         android:icon="@drawable/ic_home"
         android:title="Главная" />
     <item
-        android:id="@+id/favorites"
+        android:id="@+id/favoritesFragment"
         android:icon="@drawable/ic_favorites"
         android:title="Избранное" />
     <item
-        android:id="@+id/profile"
+        android:id="@+id/profileFragment"
         android:icon="@drawable/ic_profile"
         android:title="Аккаунт" />
 

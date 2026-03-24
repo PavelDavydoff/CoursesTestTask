@@ -1,6 +1,7 @@
 package com.example.coursestesttask
 
 import android.os.Bundle
+import android.util.Log
 import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import androidx.navigation.fragment.NavHostFragment
@@ -22,6 +23,10 @@ class RootActivity : AppCompatActivity() {
         val navController = navHostFragment.navController
 
         binding.bottomNavigationView.setupWithNavController(navController)
+
+        navController.addOnDestinationChangedListener { _, destination, _ ->
+            Log.d("NAV", "Destination: ${resources.getResourceName(destination.id)}")
+        }
 
         navController.addOnDestinationChangedListener { _, destination, _ ->
             with(binding) {

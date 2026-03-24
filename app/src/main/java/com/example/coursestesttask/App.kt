@@ -1,6 +1,7 @@
 package com.example.coursestesttask
 
 import android.app.Application
+import com.example.coursestesttask.favorites.favoritesModule
 import com.example.coursestesttask.home.dataModule
 import com.example.coursestesttask.home.domainModule
 import com.example.coursestesttask.login.loginModule
@@ -13,7 +14,7 @@ class App : Application() {
 
         startKoin {
             androidContext(this@App)
-            modules(loginModule, dataModule, domainModule)
+            modules(loginModule, dataModule, domainModule, favoritesModule)
         }
     }
 }
