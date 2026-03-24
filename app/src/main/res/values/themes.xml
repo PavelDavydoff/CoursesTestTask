@@ -7,13 +7,16 @@
 
     <style name="Theme.CoursesTestTask" parent="Base.Theme.CoursesTestTask" />
 
-    <style name="CustomActiveIndicator">
+    <style name="CustomActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
         <item name="android:color">#32333A</item>
-        <item name="shapeAppearance">@style/IndicatorShape</item>
+        <item name="android:shape">rectangle</item>
+        <item name="shapeAppearanceOverlay">@style/IndicatorShape</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
     </style>
 
     <style name="IndicatorShape">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">50%</item>
+        <item name="cornerSize">8dp</item>
     </style>
 </resources>
