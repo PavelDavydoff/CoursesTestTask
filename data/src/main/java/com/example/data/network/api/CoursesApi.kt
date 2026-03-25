@@ -1,5 +1,6 @@
-package com.example.data
+package com.example.data.network.api
 
+import com.example.data.network.dto.CoursesResponseDto
 import retrofit2.http.GET
 import retrofit2.http.Query
 

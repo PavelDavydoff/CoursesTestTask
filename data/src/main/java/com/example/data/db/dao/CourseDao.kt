@@ -1,10 +1,11 @@
-package com.example.data
+package com.example.data.db.dao
 
 import androidx.room.Dao
 import androidx.room.Delete
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
+import com.example.data.db.entity.CourseEntity
 import kotlinx.coroutines.flow.Flow
 
 @Dao

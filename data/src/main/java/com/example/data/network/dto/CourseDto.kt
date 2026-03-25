@@ -1,4 +1,4 @@
-package com.example.data
+package com.example.data.network.dto
 
 import com.example.domain.Course
 

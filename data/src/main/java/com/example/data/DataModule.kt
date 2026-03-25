@@ -1,6 +1,10 @@
 package com.example.data
 
 import androidx.room.Room
+import com.example.data.db.Database
+import com.example.data.db.FavoriteRepositoryImpl
+import com.example.data.network.CoursesRepositoryImpl
+import com.example.data.network.api.CoursesApi
 import com.example.domain.CoursesRepository
 import com.example.domain.FavoriteRepository
 import com.example.domain.FavoriteUseCase
