@@ -25,10 +25,6 @@ class RootActivity : AppCompatActivity() {
         binding.bottomNavigationView.setupWithNavController(navController)
 
         navController.addOnDestinationChangedListener { _, destination, _ ->
-            Log.d("NAV", "Destination: ${resources.getResourceName(destination.id)}")
-        }
-
-        navController.addOnDestinationChangedListener { _, destination, _ ->
             with(binding) {
                 when (destination.id) {
                     R.id.loginFragment -> {
