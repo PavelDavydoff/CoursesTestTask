@@ -2,7 +2,7 @@ package com.example.feature_home
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.domain.Course
+import com.example.domain.models.Course
 import com.example.domain.FavoriteUseCase
 import com.example.domain.GetCoursesUseCase
 import kotlinx.coroutines.flow.MutableStateFlow

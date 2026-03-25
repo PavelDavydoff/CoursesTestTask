@@ -1,6 +1,6 @@
 package com.example.data.network.dto
 
-import com.example.domain.Course
+import com.example.domain.models.Course
 
 data class CourseDto(
     val id: Int,

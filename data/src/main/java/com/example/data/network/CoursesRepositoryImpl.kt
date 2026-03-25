@@ -2,7 +2,7 @@ package com.example.data.network
 
 import android.util.Log
 import com.example.data.network.api.CoursesApi
-import com.example.domain.Course
+import com.example.domain.models.Course
 import com.example.domain.CoursesRepository
 
 class CoursesRepositoryImpl(

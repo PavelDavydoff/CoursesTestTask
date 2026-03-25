@@ -1,6 +1,6 @@
 package com.example.feature_home
 
-import com.example.domain.Course
+import com.example.domain.models.Course
 
 data class HomeState(
     val isLoading: Boolean = false,

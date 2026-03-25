@@ -3,7 +3,7 @@ package com.example.core_ui
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.example.domain.Course
+import com.example.domain.models.Course
 
 class CoursesAdapter(private val onFavoriteClick: (Course) -> Unit) :
     RecyclerView.Adapter<CourseViewHolder>() {

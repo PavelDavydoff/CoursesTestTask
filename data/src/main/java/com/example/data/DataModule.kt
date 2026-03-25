@@ -8,9 +8,9 @@ import com.example.data.network.api.CoursesApi
 import com.example.domain.CoursesRepository
 import com.example.domain.FavoriteRepository
 import com.example.domain.FavoriteUseCase
-import com.example.domain.FavoriteUseCaseImpl
+import com.example.domain.impl.FavoriteUseCaseImpl
 import com.example.domain.GetCoursesUseCase
-import com.example.domain.GetCoursesUseCaseImpl
+import com.example.domain.impl.GetCoursesUseCaseImpl
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 import org.koin.android.ext.koin.androidContext

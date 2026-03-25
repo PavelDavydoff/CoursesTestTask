@@ -5,7 +5,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.example.core.DateFormatter
-import com.example.domain.Course
+import com.example.domain.models.Course
 
 class CourseViewHolder(
     itemView: View,

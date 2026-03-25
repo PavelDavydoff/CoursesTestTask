@@ -1,6 +1,6 @@
 package com.example.data.db
 
-import com.example.domain.Course
+import com.example.domain.models.Course
 import com.example.domain.FavoriteRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map

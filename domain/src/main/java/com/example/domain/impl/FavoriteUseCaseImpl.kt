@@ -1,5 +1,8 @@
-package com.example.domain
+package com.example.domain.impl
 
+import com.example.domain.FavoriteRepository
+import com.example.domain.FavoriteUseCase
+import com.example.domain.models.Course
 import kotlinx.coroutines.flow.Flow
 
 class FavoriteUseCaseImpl(private val favoriteRepository: FavoriteRepository) : FavoriteUseCase {

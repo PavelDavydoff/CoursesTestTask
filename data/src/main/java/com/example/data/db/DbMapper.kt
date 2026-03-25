@@ -1,7 +1,7 @@
 package com.example.data.db
 
 import com.example.data.db.entity.CourseEntity
-import com.example.domain.Course
+import com.example.domain.models.Course
 
 object DbMapper {
 

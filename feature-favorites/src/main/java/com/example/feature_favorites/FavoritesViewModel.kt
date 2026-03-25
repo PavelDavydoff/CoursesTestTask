@@ -4,7 +4,7 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.domain.Course
+import com.example.domain.models.Course
 import com.example.domain.FavoriteUseCase
 import kotlinx.coroutines.launch
 
