@@ -48,6 +48,7 @@ dependencies {
     implementation(project(":feature-profile"))
 
     implementation(project(":domain"))
+    implementation(project(":data"))
     implementation(project(":core"))
     implementation(project(":core-ui"))
 

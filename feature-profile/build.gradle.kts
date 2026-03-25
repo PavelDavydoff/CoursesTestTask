@@ -4,6 +4,9 @@ plugins {
 }
 
 android {
+    buildFeatures {
+        viewBinding = true
+    }
     namespace = "com.example.feature_profile"
     compileSdk = 36
 
@@ -36,4 +39,5 @@ dependencies {
     implementation(project(":core"))
 
     implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.constraintlayout)
 }

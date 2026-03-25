@@ -4,6 +4,9 @@ plugins {
 }
 
 android {
+    buildFeatures {
+        viewBinding = true
+    }
     namespace = "com.example.feature_login"
     compileSdk = 36
 
@@ -37,6 +40,8 @@ dependencies {
 
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
+    implementation (libs.androidx.navigation.ui.ktx)
+    implementation(libs.androidx.navigation.fragment)
 
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7")
 
