@@ -24,3 +24,11 @@ dependencyResolutionManagement {
 
 rootProject.name = "CoursesTestTask"
 include(":app")
+include(":data")
+include(":domain")
+include(":core")
+include(":core-ui")
+include(":feature-home")
+include(":feature-login")
+include(":feature-favorites")
+include(":feature-profile")

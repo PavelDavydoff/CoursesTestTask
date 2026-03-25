@@ -42,6 +42,15 @@ android {
 }
 
 dependencies {
+    implementation(project(":feature-home"))
+    implementation(project(":feature-favorites"))
+    implementation(project(":feature-login"))
+    implementation(project(":feature-profile"))
+
+    implementation(project(":domain"))
+    implementation(project(":core"))
+    implementation(project(":core-ui"))
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
