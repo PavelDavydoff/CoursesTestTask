@@ -12,7 +12,7 @@ import com.example.feature_favorites.databinding.FragmentFavoritesBinding
 
 import org.koin.androidx.viewmodel.ext.android.viewModel
 
-class FavoritesFragment : Fragment() {
+internal class FavoritesFragment : Fragment() {
     private var _binding: FragmentFavoritesBinding? = null
     private val binding get() = _binding!!
 

@@ -9,7 +9,7 @@ import com.example.data.db.entity.CourseEntity
 import kotlinx.coroutines.flow.Flow
 
 @Dao
-interface CourseDao {
+internal interface CourseDao {
 
     @Insert(entity = CourseEntity::class, onConflict = OnConflictStrategy.Companion.REPLACE)
     fun insertCourse(courseEntity: CourseEntity)

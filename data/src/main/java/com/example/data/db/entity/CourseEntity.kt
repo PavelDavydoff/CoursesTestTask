@@ -4,7 +4,7 @@ import androidx.room.Entity
 import androidx.room.PrimaryKey
 
 @Entity(tableName = "course_table")
-data class CourseEntity(
+internal data class CourseEntity(
     @PrimaryKey
     val id: Int,
     val title: String,

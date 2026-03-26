@@ -2,7 +2,7 @@ package com.example.data.network.dto
 
 import com.example.domain.models.Course
 
-data class CourseDto(
+internal data class CourseDto(
     val id: Int,
     val title: String,
     val text: String,

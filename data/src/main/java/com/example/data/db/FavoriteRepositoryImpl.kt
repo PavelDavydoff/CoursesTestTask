@@ -5,7 +5,7 @@ import com.example.domain.FavoriteRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 
-class FavoriteRepositoryImpl(
+internal class FavoriteRepositoryImpl(
     private val database: Database
 ) : FavoriteRepository {
     override fun addToFavorites(course: Course) {

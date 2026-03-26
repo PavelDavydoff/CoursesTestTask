@@ -12,7 +12,7 @@ import androidx.navigation.fragment.findNavController
 import com.example.feature_login.databinding.FragmentLoginBinding
 import org.koin.androidx.viewmodel.ext.android.viewModel
 
-class LoginFragment : Fragment() {
+internal class LoginFragment : Fragment() {
 
     private var _binding: FragmentLoginBinding? = null
 

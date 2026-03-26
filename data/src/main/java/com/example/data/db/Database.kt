@@ -6,6 +6,6 @@ import com.example.data.db.dao.CourseDao
 import com.example.data.db.entity.CourseEntity
 
 @Database(version = 1, entities = [CourseEntity::class])
-abstract class Database : RoomDatabase() {
+internal abstract class Database : RoomDatabase() {
     abstract fun courseDao(): CourseDao
 }

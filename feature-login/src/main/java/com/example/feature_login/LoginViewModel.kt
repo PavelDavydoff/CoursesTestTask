@@ -5,7 +5,7 @@ import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import com.example.core.EmailValidator
 
-class LoginViewModel : ViewModel() {
+internal class LoginViewModel : ViewModel() {
 
     private val _state = MutableLiveData(LoginState())
     val state: LiveData<LoginState> = _state

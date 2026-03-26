@@ -8,7 +8,7 @@ import com.example.domain.models.Course
 import com.example.domain.FavoriteUseCase
 import kotlinx.coroutines.launch
 
-class FavoritesViewModel(private val favoriteUseCase: FavoriteUseCase) : ViewModel() {
+internal class FavoritesViewModel(private val favoriteUseCase: FavoriteUseCase) : ViewModel() {
     private val stateLiveData = MutableLiveData<FavoritesStateUi>()
     fun observeState(): LiveData<FavoritesStateUi> = stateLiveData
 

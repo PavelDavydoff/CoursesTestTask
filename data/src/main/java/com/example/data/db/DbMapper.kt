@@ -3,7 +3,7 @@ package com.example.data.db
 import com.example.data.db.entity.CourseEntity
 import com.example.domain.models.Course
 
-object DbMapper {
+internal object DbMapper {
 
     fun toDomain(courseEntity: CourseEntity): Course {
         return Course(

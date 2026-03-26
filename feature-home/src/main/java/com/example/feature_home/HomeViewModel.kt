@@ -10,7 +10,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
-class HomeViewModel(
+internal class HomeViewModel(
     private val getCoursesUseCase: GetCoursesUseCase,
     private val favoriteUseCase: FavoriteUseCase
 ) : ViewModel() {

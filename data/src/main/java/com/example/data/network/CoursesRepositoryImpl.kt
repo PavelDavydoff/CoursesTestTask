@@ -5,7 +5,7 @@ import com.example.data.network.api.CoursesApi
 import com.example.domain.models.Course
 import com.example.domain.CoursesRepository
 
-class CoursesRepositoryImpl(
+internal class CoursesRepositoryImpl(
     private val api: CoursesApi
 ) : CoursesRepository {
 
