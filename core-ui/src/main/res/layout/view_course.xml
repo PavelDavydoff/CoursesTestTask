@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_252dp"
+    android:background="@drawable/course_view_bg">
+
+    <FrameLayout
+        android:id="@+id/image"
+        android:layout_width="@dimen/_0dp"
+        android:layout_height="@dimen/_114dp"
+        android:background="@drawable/course_view_bg"
+        android:clipToOutline="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imageSrc"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_cover" />
+
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/rateShape"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_8dp"
+        android:layout_marginBottom="@dimen/_8dp"
+        android:background="@drawable/transparent_shape_2"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="@id/image"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="@dimen/_6dp"
+            android:src="@drawable/ic_rate_star" />
+
+        <TextView
+            android:id="@+id/rate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="@dimen/_4dp"
+            android:layout_marginEnd="@dimen/_6dp"
+            android:textColor="@color/app_white"
+            android:textSize="@dimen/_12sp"
+            tools:text="4.9" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_4dp"
+        android:background="@drawable/transparent_shape_2"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="@dimen/_6dp"
+        android:textColor="@color/app_white"
+        app:layout_constraintBottom_toBottomOf="@id/rateShape"
+        app:layout_constraintStart_toEndOf="@id/rateShape"
+        app:layout_constraintTop_toTopOf="@id/rateShape"
+        tools:text="22 Мая 2024" />
+
+
+    <ImageView
+        android:id="@+id/favoriteButton"
+        android:layout_width="@dimen/_28dp"
+        android:layout_height="@dimen/_28dp"
+        android:layout_marginTop="@dimen/_8dp"
+        android:layout_marginEnd="@dimen/_8dp"
+        android:background="@drawable/transparent_shape"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_favorite_2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16dp"
+        android:layout_marginTop="@dimen/_16dp"
+        android:textColor="@color/app_white"
+        android:textSize="@dimen/_16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/image"
+        tools:text="Java разработчик с нуля" />
+
+    <TextView
+        android:id="@+id/description"
+        android:layout_width="@dimen/_0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_16dp"
+        android:layout_marginTop="@dimen/_12dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="@color/app_white"
+        android:textSize="@dimen/_12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        tools:text="Очень длинное описание курса, которое разумеется не влезет полностью в мой TextView. Что и требуется для проверки верстки согласно ТЗ." />
+
+    <TextView
+        android:id="@+id/price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16dp"
+        android:layout_marginTop="@dimen/_16dp"
+        android:textColor="@color/app_white"
+        android:textSize="@dimen/_16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/description"
+        tools:text="999 ₽" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_16dp"
+        android:layout_marginEnd="@dimen/_16dp"
+        android:textColor="@color/app_green"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/description"
+        tools:text="Подробнее ➝" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

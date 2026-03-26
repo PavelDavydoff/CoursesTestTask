@@ -1,14 +1,15 @@
 plugins {
     alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
 }
 
 android {
-    namespace = "com.example.coursestesttask"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
+    buildFeatures {
+        viewBinding = true
     }
+
+    namespace = "com.example.coursestesttask"
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.coursestesttask"
@@ -33,15 +34,29 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+
+    kotlinOptions {
+        jvmTarget = "11"
+    }
 }
 
 dependencies {
+    implementation(project(":feature-home"))
+    implementation(project(":feature-favorites"))
+    implementation(project(":feature-login"))
+    implementation(project(":feature-profile"))
+
+    implementation(project(":domain"))
+    implementation(project(":data"))
+    implementation(project(":core"))
+    implementation(project(":core-ui"))
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
-    testImplementation(libs.junit)
-    androidTestImplementation(libs.androidx.junit)
-    androidTestImplementation(libs.androidx.espresso.core)
+    implementation(libs.androidx.navigation.fragment)
+    implementation(libs.androidx.navigation.ui.ktx)
+    implementation(libs.koin.android)
 }

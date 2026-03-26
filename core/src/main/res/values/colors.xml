@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_white">#f2f2f3</color>
+    <color name="app_green">#12b956</color>
+    <color name="app_black">#151515</color>
+    <color name="app_gray">#24252a</color>
+</resources>
